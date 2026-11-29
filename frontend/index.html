@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tienda | Gestión de productos</title><link rel="stylesheet" href="styles.css"><script src="config.js" defer></script><script src="app.js" defer></script></head>
+<body><main class="container"><header><p class="eyebrow">BASES DE DATOS · CRUD</p><h1>Gestión de productos</h1><p>Administra los productos de la tienda desde MongoDB.</p></header>
+<section class="panel"><h2 id="form-title">Agregar producto</h2><form id="product-form"><label for="name">Nombre del producto</label><div class="controls"><input id="name" name="name" placeholder="Ej. Teclado" required autocomplete="off"><button id="save" type="submit">Agregar</button><button id="cancel" type="button" class="secondary" hidden>Cancelar</button></div></form></section>
+<section class="panel"><div class="heading"><h2>Productos registrados <span id="count"></span></h2><button id="reload" class="secondary" type="button">Actualizar lista</button></div><p id="status" role="status" aria-live="polite">Conectando con el servidor…</p><div class="table-wrap"><table><thead><tr><th>Nombre</th><th>Creación</th><th>Actualización</th><th>Acciones</th></tr></thead><tbody id="products"></tbody></table></div></section>
+<section class="panel" id="details" hidden><div class="heading"><h2>Detalle del producto</h2><button class="secondary" id="close-details">Cerrar</button></div><dl id="detail-fields"></dl></section>
+<footer>Node.js · Express · TypeScript · MongoDB</footer></main></body></html>
